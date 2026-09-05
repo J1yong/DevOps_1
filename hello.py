@@ -32,3 +32,6 @@ print("Username:", username)
 print("Age:", age)
 print("Category:", category)
 print("=======================================")
+
+if int(age) > 40 and category == "gamer":
+    print("You are an experienced gamer!")
