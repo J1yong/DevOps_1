@@ -11,3 +11,14 @@ print("Username:", username)
 print("Bio:", Bio)  
 print("Followers:", follower)
 
+follower == 1674
+
+follower += 50
+print ("Updated Followers  day1:", follower)
+
+follower -= 20
+print ("Updated Followers  day2:", follower)
+
+follower -= 10
+print ("Updated Followers  day3:", follower)
+
