@@ -22,3 +22,13 @@ print ("Updated Followers  day2:", follower)
 follower -= 10
 print ("Updated Followers  day3:", follower)
 
+username = input("Enter your new username: ")
+age = input("Enter your age: ")
+category = input("Enter your category (e.g., gamer, coder, etc.): ")
+
+print("=======================================")
+print("Call of duty profile")
+print("Username:", username)
+print("Age:", age)
+print("Category:", category)
+print("=======================================")
