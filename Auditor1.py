@@ -17,3 +17,6 @@ while True:
     if quantity < 0:
         print("Error: Stock quantity cannot be negative.")
         continue
+
+    inventory += quantity
+    print("Current inventory:", inventory)
