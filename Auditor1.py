@@ -12,3 +12,8 @@ while True:
         continue
 
     quantity = int(quantity)
+
+
+    if quantity < 0:
+        print("Error: Stock quantity cannot be negative.")
+        continue
