@@ -6,3 +6,4 @@ while True:
 
     if quantity.lower() == "quit":
         break
+    quantity = int(quantity)
